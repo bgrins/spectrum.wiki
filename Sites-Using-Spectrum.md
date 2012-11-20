@@ -4,3 +4,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * WebKit Developer Tools: http://trac.webkit.org/browser/trunk/Source/WebCore/inspector/front-end/Spectrum.js
 * [Foliotek Presentation](http://presentation.foliotek.com).  Spectrum is in use in the Foliotek Presentation ePortfolio platform to allow users to choose text colors based on their design and previously selected colors.  It uses multiple palettes with custom CSS to lay them out in a different way.  Foliotek has also sponsored some of the design and palette updates.
 * [ManyTools CSS3 Tools](http://manytools.org/css3).  A few tools for generating CSS3 properties - uses Spectrum for choosing colors associated with the properties.
+* [color-hex Color Information](http://www.color-hex.com/).  Get information about any hex code, and use the colorpicker at the top of the page to jump to one.
