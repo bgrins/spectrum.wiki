@@ -6,3 +6,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [ManyTools CSS3 Tools](http://manytools.org/css3).  A few tools for generating CSS3 properties - uses Spectrum for choosing colors associated with the properties.
 * [color-hex Color Information](http://www.color-hex.com/).  Get information about any hex code, and use the colorpicker at the top of the page to jump to one.
 * [Pattern Reader](http://dragonfli.es/patternreader/)
+* [TeamMania/TeamCaller] (http://www.teammania.net, http://www.teamcaller.net). Spectrum gives our users the ability to customize their website colors.
