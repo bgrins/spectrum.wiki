@@ -7,3 +7,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [color-hex Color Information](http://www.color-hex.com/).  Get information about any hex code, and use the colorpicker at the top of the page to jump to one.
 * [Pattern Reader](http://dragonfli.es/patternreader/)
 * [TeamMania/TeamCaller] (http://www.teamcaller.net). Spectrum gives our users the ability to customize their website colors.
+* [LED Poker Table] (http://jrtrzeciak.wordpress.com/) Rather than using Spectrum on a traditional website, I use it for a web-based controller on my local network. It's a great way to change to color of RGB LEDs using a GUI.
