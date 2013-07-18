@@ -11,4 +11,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [Eyedropper Chrome Extension](https://chrome.google.com/webstore/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka)
 * [Cupcake Wrapper Creator](http://www.makecupcakewrappers.com) Used as part of a very flexible palate-based color dialog. 
 * [StoryBoard That](http://www.storyboardthat.com/).  Uses spectrum to choose colors for different aspects of the storyboard scenes.  Uses a custom predefined palette for each object type (outside of the colorpicker) that calls the spectrum API.
-* [CSS Shape Generator] (http://www.samuelrossille.com/home/css-shape-generator.html). Uses Spectrum as the color picker to change shape colors. bit.ly/1atMQzy
+* [CSS Shape Generator] (http://www.samuelrossille.com/home/css-shape-generator.html). Uses Spectrum as the color picker to change shape colors. http://bit.ly/1atMQzy
