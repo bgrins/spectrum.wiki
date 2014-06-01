@@ -15,3 +15,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [CSS Shape Generator] (http://www.samuelrossille.com/home/css-shape-generator.html). Uses Spectrum as the color picker to change shape colors. http://bit.ly/1atMQzy
 * [Cynjen](http://cynjen.cynicstudios.com/) is a HTML5 drawing app built with webcomics in mind [Read more about Cynjen](http://cynjendev.tumblr.com/about).
 * [Invoice Ninja](https://github.com/hillelcoren/invoice-ninja). Spectrum enables our users to customize their invoice designs.
+* [html5eyeball select your eyeball demo](http://robgithub.github.io/html5eyeball/examples/select_your_eyeball.html). Lots of Spectrum colour pickers allow full eyeball customisation.
