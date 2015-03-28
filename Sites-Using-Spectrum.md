@@ -18,3 +18,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [html5eyeball select your eyeball demo](http://robgithub.github.io/html5eyeball/examples/select_your_eyeball.html). Lots of Spectrum colour pickers allow full eyeball customisation.
 * [jqPropertyGrid](https://github.com/ValYouW/jqPropertyGrid). A simple property grid using Spectrum to edit `color` fields.
 * [Random Photo Screensaver](http://www.abscreensavers.com/random-photo-screensaver/). Used in [configuration screen](http://www.abscreensavers.com/random-photo-screensaver/configuration/?tab=wallpaper) of photo screensaver for Windows computers to select background colours of screen/desktop wallpaper.
+* [Mastercam Color Converter](http://www.mastercam-color.thadseaver.com/index.html) Converts Mastercam (CAD/CAM software) color numbers to hex codes. I used Spectrum to re-create the Mastercam color palette and do the conversion. [On Github](https://github.com/thadseaver/mastercam-color-converter).
