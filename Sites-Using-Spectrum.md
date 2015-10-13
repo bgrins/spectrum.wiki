@@ -1,5 +1,6 @@
 Spectrum was originally built for a 10k Apart Entry, ColorStash.
 
+* [https://www.bootpress.org/themeroller/](Bootstrap ThemeRoller - A Custom Theme Generator) for compiling LESS Bootstrap files.  Spectrum is used to graphically display and edit the hex and rgb(a) values found within the Ace.js editor.
 * [http://briangrinstead.com/colorstash/](http://briangrinstead.com/colorstash/).  ColorStash uses the flat mode for a big picking area, and uses media queries to change the width of the picker depending on resolution.  You can add `body .sp-container { width: 100%; }` or any other value and it will properly resize all other elements inside.
 * Chrome Developer Tools: https://chromium.googlesource.com/chromium/blink/+/HEAD/Source/devtools/front_end/Spectrum.js.  More details here: http://www.briangrinstead.com/blog/chrome-developer-tools-colorpicker-implementation.
 * Safari Developer Tools: http://trac.webkit.org/browser/trunk/Source/WebInspectorUI/UserInterface/CSSColorPicker.js
