@@ -22,3 +22,4 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [Mastercam Color Converter](http://www.mastercam-color.thadseaver.com/index.html) Converts Mastercam (CAD/CAM software) color numbers to hex codes. I used Spectrum to re-create the Mastercam color palette and do the conversion. [On Github](https://github.com/thadseaver/mastercam-color-converter).
 * [VersionOne](http://www.versionone.com/). At VersionOne we are using the Spectrum Color Picker in our list customization options.
 * [HealthGraph India Ltd](http://healthgraph.in/). At HealthGraph it is used to customize the calendar events background.
+* [UI Kit Customizer](http://getuikit.com/docs/customizer.html) - provides Color Picker for building custom UI Kit themes.
