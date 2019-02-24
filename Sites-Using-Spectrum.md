@@ -23,5 +23,5 @@ Spectrum was originally built for a 10k Apart Entry, ColorStash.
 * [VersionOne](http://www.versionone.com/). At VersionOne we are using the Spectrum Color Picker in our list customization options.
 * [HealthGraph India Ltd](http://healthgraph.in/). At HealthGraph it is used to customize the calendar events background.
 * [UI Kit Customizer](http://getuikit.com/docs/customizer.html) - provides Color Picker for building custom UI Kit themes.
-* [Anonynote](https://anonynote.net) is a free web app for quickly and anonymously storing notes. Users may choose to colorize their notes using Spectrum.
+* [Anonynote](https://anonynote.org) is a free web app for quickly and anonymously storing notes. Users may choose to colorize their notes using Spectrum.
 * [MapChart](https://mapchart.net) is a web app for creating your own Map of the World, United States, Europe and more with custom colors and descriptions. Spectrum is used in the map-making process.
